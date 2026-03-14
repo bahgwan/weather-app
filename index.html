@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Weather App</title>
+</head>
+<body>
+  <div class="card">
+    <div class="search">
+      <input
+        type="text"
+        placeholder="Enter city name (e.g. London)"
+        autocomplete="off"
+      />
+      <button aria-label="Search city">
+        <img src="images/search.png" class="dile" alt="Search" />
+      </button>
+    </div>
+
+    <div class="status-row">
+      <div class="error">
+        <p>invalid city name</p>
+      </div>
+      <div class="loading">
+        <p>Loading...</p>
+      </div>
+    </div>
+
+    <div class="weather">
+      <img src="images/rain.png" class="weather-icon" alt="Weather icon" />
+      <h1 class="temp">22°C</h1>
+      <h2 class="city">New York</h2>
+
+      <p class="description">Light rain</p>
+
+      <div class="details">
+        <div class="col">
+          <img src="images/humidity.png" class="humidity" alt="Humidity" />
+          <div>
+            <p class="humid">50%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+        <div class="col">
+          <img src="images/wind.png" class="wind" alt="Wind speed" />
+          <div>
+            <p class="nfas">12 m/s</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
